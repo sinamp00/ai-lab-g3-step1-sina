@@ -1,12 +1,13 @@
 # پروژه مسیریاب هوشمند شهری (`City Router`) — چالش شبکه دوبعدی
 **آزمایشگاه هوش مصنوعی — مخزن جامع پروژه**  
 **عضو این مخزن:** سینا محمد پورپورانی (مسئول مستندسازی (Documentation))  
+**مخزن رسمی گیت‌هاب:** [https://github.com/sinamp00/ai-lab-g3-step1-sina](https://github.com/sinamp00/ai-lab-g3-step1-sina)  
 
 ---
 
 <div dir="rtl">
 
-## ۱. معماری تک‌مخزنی و وضعیت گام‌های ۱ تا ۴
+## ۱. معماری تک‌مخزنی و وضعیت گام‌های ۱ تا ۵
 تمامی مراحل پروژه در همین مخزن پوشه‌بندی و با تگ‌های رسمی گیت ثبت شده‌اند:
 
 | گام | پوشه | تگ گیت | خلاصه دستاوردها |
@@ -14,28 +15,27 @@
 | **گام ۱** | [`step1/`](step1/) | `step1` | تعریف مسئله، مؤلفه‌های PEAS، ویژگی‌های محیط و عامل‌های پایه |
 | **گام ۲** | [`step2/`](step2/) | `step2` | نقشه دولایه (`grid` + `traffic`)، مقایسه `BFS`, `DFS`, `A*` و فایل‌های JSON |
 | **گام ۳** | [`step3/`](step3/) | `step3` | تحلیل اکتشافی داده‌ها (`EDA`) روی ۲۰۰ نقشه و بازی `Nim` با چالش `Smart B` |
-| **گام ۴** | [`step4/`](step4/) | `step4` | مدل پایه (`BFS` و `DummyClassifier`)، ارزیابی اولیه، ثبت محدودیت‌ها و چالش `منحنی `max_depth` درخت تصمیم (`1..10`) و معیار `F1`` |
+| **گام ۴** | [`step4/`](step4/) | `step4` | مدل پایه (`BFS` و `DummyClassifier`)، ارزیابی اولیه و چالش‌های `lab4` |
+| **گام ۵** | [`step5/`](step5/) | `step5` | الگوریتم اصلی (`Traffic-Aware A*`, `Random Forest`, `k-means`) و `lab5` با چالش غنی‌سازی توصیف‌های متنی غذاها در `TF-IDF` برای حل مشکل Cold Start |
 
 ---
 
-## ۲. نقش‌های گروه ۳ در گام چهارم (اسلاید ۳۱)
+## ۲. نقش‌های گروه ۳ در گام پنجم
 
-| ردیف | عضو گروه ۳ | نقش تخصصی | تسک گام ۴ | مستند اختصاصی در `step4/notes/` |
+| ردیف | عضو گروه ۳ | نقش تخصصی | تسک گام ۵ | مستند اختصاصی در `step5/notes/` |
 | :---: | :--- | :--- | :--- | :--- |
-| ۱ | **ایلیا آزادپور** | نماینده و طراحی | انتخاب `baseline` و معیار مقایسه + گزارش نماینده | `baseline_and_metric_design_spec.md` |
-| ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | پیاده‌سازی `baseline` و چالش متریک فاصله | `baseline_implementation_spec.md` |
-| ۳ | **قاعدیان** | داده و ارزیابی | اجرای ارزیابی اولیه + چالش `range(10)` | `initial_evaluation_report.md` |
-| ۴ | **سینا محمد پورپورانی** | مستندسازی | ثبت نتایج و محدودیت‌ها + چالش `max_depth` | `results_and_limitations_report.md` |
-
-> **مالکیت این مخزن:** تمام مستندات اختصاصی و تفسیرهای این مخزن به‌طور مستقل توسط **سینا محمد پورپورانی** با زاویه دید نقش ایشان نگاشته شده است (`step4/notes/results_and_limitations_report.md`).
+| ۱ | **ایلیا آزادپور** | نماینده و طراحی | شبه‌کد و طراحی الگوریتم اصلی + گزارش نماینده | `algorithm_design_and_pseudocode.md` |
+| ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | پیاده‌سازی کامل الگوریتم اصلی و چالش تنظیم `k` | `main_algorithm_implementation_spec.md` |
+| ۳ | **قاعدیان** | داده و ارزیابی | ارزیابی کمی در برابر Baseline و چالش میانگین خوشه | `evaluation_and_benchmark_report.md` |
+| ۴ | **سینا محمد پورپورانی** | مستندسازی | توضیح الگوریتم، تفسیر سه‌گانه و چالش `TF-IDF` | `algorithm_documentation_and_report.md` |
 
 ---
 
-## ۳. راهنمای اجرای گام چهارم
+## ۳. راهنمای اجرای گام پنجم
 ```bash
 pip install -r requirements.txt
-jupyter notebook step4/city_router_baseline.ipynb
-jupyter notebook step4/lab4_nim_ml_sklearn.ipynb
+jupyter notebook step5/city_router_main_algorithm.ipynb
+jupyter notebook step5/lab5_recommender_clustering.ipynb
 ```
 
 </div>

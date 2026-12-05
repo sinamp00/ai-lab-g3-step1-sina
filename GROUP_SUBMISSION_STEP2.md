@@ -25,9 +25,9 @@
 
 | ردیف | نام و نام خانوادگی | نقش تخصصی در پروژه | پیوند مخزن GitHub (همان مخزن پایه) | مسیر گام دوم در مخزن | مستند تخصصی فردی |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| ۱ | **ایلیا آزادپور** | **نماینده گروه و طراحی** | `https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya` | [`/step2`](https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya/tree/main/step2) | `city_environment_spec.md` + گزارش نماینده |
-| ۲ | **سپهر صابری** | **کدنویسی و الگوریتم‌ها** | `https://github.com/sepehr-saberi/ai-lab-g3-step1-sepehr` | [`/step2`](https://github.com/sepehr-saberi/ai-lab-g3-step1-sepehr/tree/main/step2) | `algorithm_and_challenge_spec.md` |
-| ۳ | **قاعدیان** | **داده و ارزیابی** | `https://github.com/ghaedian/ai-lab-g3-step1-ghaedian` | [`/step2`](https://github.com/ghaedian/ai-lab-g3-step1-ghaedian/tree/main/step2) | `dataset_and_validation_report.md` |
+| ۱ | **ایلیا آزادپور** | **نماینده گروه و طراحی** | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | [`/step2`](https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya/tree/master/step2) | `city_environment_spec.md` + گزارش نماینده |
+| ۲ | **سپهر صابری** | **کدنویسی و الگوریتم‌ها** | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | [`/step2`](https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr/tree/main/step2) | `algorithm_and_challenge_spec.md` |
+| ۳ | **قاعدیان** | **داده و ارزیابی** | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` | [`/step2`](https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian/tree/main/step2) | `dataset_and_validation_report.md` |
 | ۴ | **سینا محمد پورپورانی** | **مستندسازی** | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | [`/step2`](https://github.com/sinamp00/ai-lab-g3-step1-sina/tree/main/step2) | `environment_datasheet.md` |
 
 > **نکته دسترسی برای مصحح محترم:** با مراجعه به لینک مخزن هر عضو، پوشه `step2/` شامل کدهای اجرایی، نقشه و مستندات مربوطه است. همچنین با اجرای دستور `git checkout step2` تگ اختصاصی این گام فراخوانی می‌شود.
