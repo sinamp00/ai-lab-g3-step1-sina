@@ -1,5 +1,5 @@
-# پروژه مسیریاب هوشمند شهری (`City Router`) — چالش شبکه دوبعدی
-**آزمایشگاه هوش مصنوعی — مخزن جامع پروژه**  
+# پروژه مسیریاب هوشمند شهری (`City Router`)، چالش شبکه دوبعدی
+**آزمایشگاه هوش مصنوعی، مخزن جامع پروژه**  
 **عضو این مخزن:** سینا محمد پورپورانی (مسئول مستندسازی (Documentation))  
 **مخزن رسمی گیت‌هاب:** [https://github.com/sinamp00/ai-lab-g3-step1-sina](https://github.com/sinamp00/ai-lab-g3-step1-sina)  
 
@@ -16,7 +16,7 @@
 | **گام ۲** | [`step2/`](step2/) | `step2` | نقشه دولایه (`grid` + `traffic`)، مقایسه `BFS`, `DFS`, `A*` و فایل‌های JSON |
 | **گام ۳** | [`step3/`](step3/) | `step3` | تحلیل اکتشافی داده‌ها (`EDA`) روی ۲۰۰ نقشه و بازی `Nim` با چالش `Smart B` |
 | **گام ۴** | [`step4/`](step4/) | `step4` | مدل پایه (`BFS` و `DummyClassifier`)، ارزیابی اولیه و چالش‌های `lab4` |
-| **گام ۵** | [`step5/`](step5/) | `step5` | الگوریتم اصلی (`Traffic-Aware A*`, `Random Forest`, `k-means`) و `lab5` با چالش غنی‌سازی توصیف‌های متنی غذاها در `TF-IDF` برای حل مشکل Cold Start |
+| **گام ۵** | [`step5/`](step5/) | `step5` | الگوریتم اصلی (`Traffic-Aware A*`, `Random Forest` با `5-Fold CV`, `k-means`) و `lab5` با تفسیر کامل و چالش `TF-IDF` |
 
 ---
 
@@ -27,7 +27,7 @@
 | ۱ | **ایلیا آزادپور** | نماینده و طراحی | شبه‌کد و طراحی الگوریتم اصلی + گزارش نماینده | `algorithm_design_and_pseudocode.md` |
 | ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | پیاده‌سازی کامل الگوریتم اصلی و چالش تنظیم `k` | `main_algorithm_implementation_spec.md` |
 | ۳ | **قاعدیان** | داده و ارزیابی | ارزیابی کمی در برابر Baseline و چالش میانگین خوشه | `evaluation_and_benchmark_report.md` |
-| ۴ | **سینا محمد پورپورانی** | مستندسازی | توضیح الگوریتم، تفسیر سه‌گانه و چالش `TF-IDF` | `algorithm_documentation_and_report.md` |
+| ۴ | **سینا محمد پورپورانی** | مستندسازی | توضیح الگوریتم، شبه‌کد، تفسیر سه‌گانه و چالش `TF-IDF` | [`algorithm_documentation_and_report.md`](step5/notes/algorithm_documentation_and_report.md) |
 
 ---
 
