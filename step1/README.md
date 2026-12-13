@@ -62,13 +62,16 @@
 ├── README.md               # مستندات، PEAS و ویژگی‌های محیط
 ├── check_env.ipynb        # بررسی محیط پایتون و تست نسخه‌ها
 ├── city_router_grid.ipynb # کد توسعه‌یافته شبکه دوبعدی و مقایسه ۱۰۰ باره عامل‌ها
-├── requirements.txt       # پکیج‌های مورد نیاز
+├── requirements.txt       # پکیج‌های مورد نیاز (pip)
+├── environment.yml        # تعریف محیط Conda (ailab)
 └── notes/
     └── risks.md           # تحلیل ۳ ریسک اصلی پروژه و راهکارها
 ```
 
 ### اجرای تست سریع:
 ```bash
+conda env create -f environment.yml && conda activate ailab
+# یا با pip:
 pip install -r requirements.txt
 jupyter notebook check_env.ipynb
 ```
