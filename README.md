@@ -7,7 +7,7 @@
 
 <div dir="rtl">
 
-## ۱. معماری تک‌مخزنی و وضعیت گام‌های ۱ تا ۵
+## ۱. معماری تک‌مخزنی و وضعیت گام‌های ۱ تا ۶
 تمامی مراحل پروژه در همین مخزن پوشه‌بندی و با تگ‌های رسمی گیت ثبت شده‌اند:
 
 | گام | پوشه | تگ گیت | خلاصه دستاوردها |
@@ -17,6 +17,7 @@
 | **گام ۳** | [`step3/`](step3/) | `step3` | تحلیل اکتشافی داده‌ها (`EDA`) روی ۲۰۰ نقشه و بازی `Nim` با چالش `Smart B` |
 | **گام ۴** | [`step4/`](step4/) | `step4` | مدل پایه (`BFS` و `DummyClassifier`)، ارزیابی اولیه و چالش‌های `lab4` |
 | **گام ۵** | [`step5/`](step5/) | `step5` | الگوریتم اصلی (`Traffic-Aware A*`, `Random Forest` با `5-Fold CV`, `k-means`) و `lab5` با تفسیر کامل و چالش `TF-IDF` |
+| **گام ۶** | [`step6/`](step6/) | `step6` | ارزیابی با معیار مناسب (`F1`, `recall`, هزینه ترافیک)، `lab6` شبکه عصبی سگ و گربه و چالش داده سخت‌تر با ۵ تکرار |
 
 ---
 
@@ -36,6 +37,19 @@
 pip install -r requirements.txt
 jupyter notebook step5/city_router_main_algorithm.ipynb
 jupyter notebook step5/lab5_recommender_clustering.ipynb
+```
+
+---
+
+## ۴. نقش سینا در گام ششم و راهنمای اجرا
+
+| عضو | نقش | تسک گام ۶ | مستند اختصاصی |
+| :--- | :--- | :--- | :--- |
+| **سینا محمد پورپورانی** | مستندسازی | نوشتن بخش ارزیابی + چالش داده سخت‌تر در `lab6` | [`evaluation_documentation.md`](step6/notes/evaluation_documentation.md) |
+
+```bash
+pip install -r requirements.txt
+jupyter notebook step6/lab6_cat_dog_neural_net.ipynb
 ```
 
 </div>
